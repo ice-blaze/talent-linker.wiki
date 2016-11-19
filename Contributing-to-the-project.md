@@ -2,7 +2,7 @@
 You need to have composer and vagrant installed. ([More details](https://laravel.com/docs/5.3/homestead#per-project-installation))
 ```
 composer require laravel/homestead --dev
-git clone git@github.com:ice-blaze/talent-linker.git
+git clone https://github.com/ice-blaze/talent-linker.git
 cd ./talent-linker
 composer update
 php vendor/bin/homestead make
