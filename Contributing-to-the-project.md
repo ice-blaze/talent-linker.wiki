@@ -12,6 +12,7 @@ vagrant up && vagrant ssh
 
  + If you have the `ext-curl` error do `sudo apt-get install php7.0-curl` with your php version
  + If you have the `ext-dom` error do `sudo apt-get install php-xml`
+ + If you have the `ext-dom` error do `sudo apt-get install php7.0-dom` with your php version
  + If you have the `ext-mbstring` error do `sudo apt-get install php7.0-mbstring` with your php version
 
 ## Check code style before commits
