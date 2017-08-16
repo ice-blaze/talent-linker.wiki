@@ -1,4 +1,24 @@
-## MacOS
+# Set up talent-linker locally
+
+## Vagrant (MacOS, Linux, Windows)
+You need to have composer and vagrant installed. ([More details](https://laravel.com/docs/5.3/homestead#per-project-installation))
+```
+composer require laravel/homestead --dev
+git clone https://github.com/ice-blaze/talent-linker.git
+cd ./talent-linker
+composer update
+linux: php vendor/bin/homestead make
+windows: vendor\\bin\\homestead make
+vagrant up && vagrant ssh
+```
+
+ + If you have the `ext-curl` error do `sudo apt-get install php7.0-curl` with your php version
+ + If you have the `ext-dom` error do `sudo apt-get install php-xml`
+ + If you have the `ext-dom` error do `sudo apt-get install php7.0-dom` with your php version
+ + If you have the `ext-mbstring` error do `sudo apt-get install php7.0-mbstring` with your php version
+
+
+## MAMP (MacOS)
 
 1. Install MAMP : [www.mamp.info](https://www.mamp.info/en/)
 2. Clone the repository in ```/Application/MAMP/htdocs``` folder
@@ -20,23 +40,6 @@ mv composer.phar /usr/local/bin/composer
 4. From **.env.example**, create **.env** file in the root project and edit the configuration. Database, users, etc... (i.e. database called "linker")
 5. Create with PhpMyAdmin a new database called "linker". You can access to PhpMyAdmin via MAMP default page.
 6. ```composer install```
-
-## Running project locally
-You need to have composer and vagrant installed. ([More details](https://laravel.com/docs/5.3/homestead#per-project-installation))
-```
-composer require laravel/homestead --dev
-git clone https://github.com/ice-blaze/talent-linker.git
-cd ./talent-linker
-composer update
-linux: php vendor/bin/homestead make
-windows: vendor\\bin\\homestead make
-vagrant up && vagrant ssh
-```
-
- + If you have the `ext-curl` error do `sudo apt-get install php7.0-curl` with your php version
- + If you have the `ext-dom` error do `sudo apt-get install php-xml`
- + If you have the `ext-dom` error do `sudo apt-get install php7.0-dom` with your php version
- + If you have the `ext-mbstring` error do `sudo apt-get install php7.0-mbstring` with your php version
 
 ## Check code style before commits
 There is an `pre-commit.sample` file. If you copy it in `cp pre-commit.sample ./.git/hooks/pre-commit` (Don't forget to make it executable: `chmod +x ./.git/hooks/pre-commit`) before each commit, PHP-CS-Fixer will be run and check for your code style. By default it only display you the change you have to do. But if you want it to make the changes directly, you have to change your `pre-commit` file at line 4 `DRY_RUN=false`
