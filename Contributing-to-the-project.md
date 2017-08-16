@@ -1,3 +1,26 @@
+## MacOS
+
+1. Install MAMP : [www.mamp.info](https://www.mamp.info/en/)
+2. Clone the repository in ```/Application/MAMP/htdocs``` folder
+3. Install **composer**
+
+```
+php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+
+php -r "if (hash_file('SHA384', 'composer-setup.php') === '669656bab3166a7aff8a7506b8cb2d1c292f042046c5a994c43155c0be6190fa0355160742ab2e1c88d40d5be660b410') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+
+php composer-setup.php
+
+php -r "unlink('composer-setup.php');"
+
+// Make it global
+mv composer.phar /usr/local/bin/composer
+```
+
+4. From **.env.example**, create **.env** file in the root project and edit the configuration. Database, users, etc... (i.e. database called "linker")
+5. Create with PhpMyAdmin a new database called "linker". You can access to PhpMyAdmin via MAMP default page.
+6. ```composer install```
+
 ## Running project locally
 You need to have composer and vagrant installed. ([More details](https://laravel.com/docs/5.3/homestead#per-project-installation))
 ```
