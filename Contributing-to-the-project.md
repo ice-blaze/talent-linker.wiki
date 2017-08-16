@@ -41,9 +41,9 @@ mv composer.phar /usr/local/bin/composer
 5. Create with PhpMyAdmin a new database called "linker". You can access to PhpMyAdmin via MAMP default page.
 6. ```composer install```
 
-## Check code style before commits
+## 2. Check code style before commits
 There is an `pre-commit.sample` file. If you copy it in `cp pre-commit.sample ./.git/hooks/pre-commit` (Don't forget to make it executable: `chmod +x ./.git/hooks/pre-commit`) before each commit, PHP-CS-Fixer will be run and check for your code style. By default it only display you the change you have to do. But if you want it to make the changes directly, you have to change your `pre-commit` file at line 4 `DRY_RUN=false`
 
 
-## Pull Requests
+## 3. Pull Requests
 To enable us to quickly review and accept your pull requests, always create one pull request per issue and link the issue in the pull request. Never merge multiple requests in one unless they have the same root cause. Keep code changes as small as possible. Avoid pure formatting changes to code that has not been modified otherwise. Pull requests should contain tests whenever possible.
