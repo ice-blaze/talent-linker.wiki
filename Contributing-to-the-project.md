@@ -2,19 +2,12 @@
 
 ## 1.1 Vagrant (MacOS, Linux, Windows)
 You need to have composer and vagrant installed. ([More details](https://laravel.com/docs/5.3/homestead#per-project-installation))
-```
+
+```bash
 composer require laravel/homestead --dev
 git clone https://github.com/ice-blaze/talent-linker.git
 cd ./talent-linker
-composer update
-
-# Linux or MacOS
-php vendor/bin/homestead make
-
-# Windows
-vendor\\bin\\homestead make
-
-vagrant up && vagrant ssh
+composer install
 ```
 
  + If you have the `ext-curl` error do `sudo apt-get install php7.0-curl` with your php version
