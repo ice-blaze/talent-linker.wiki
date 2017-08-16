@@ -7,8 +7,13 @@ composer require laravel/homestead --dev
 git clone https://github.com/ice-blaze/talent-linker.git
 cd ./talent-linker
 composer update
-linux: php vendor/bin/homestead make
-windows: vendor\\bin\\homestead make
+
+# Linux or MacOS
+php vendor/bin/homestead make
+
+# Windows
+vendor\\bin\\homestead make
+
 vagrant up && vagrant ssh
 ```
 
