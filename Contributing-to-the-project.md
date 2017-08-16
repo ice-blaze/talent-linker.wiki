@@ -1,6 +1,6 @@
-# Set up talent-linker locally
+# 1. Set up talent-linker locally
 
-## Vagrant (MacOS, Linux, Windows)
+## 1.1 Vagrant (MacOS, Linux, Windows)
 You need to have composer and vagrant installed. ([More details](https://laravel.com/docs/5.3/homestead#per-project-installation))
 ```
 composer require laravel/homestead --dev
@@ -18,7 +18,7 @@ vagrant up && vagrant ssh
  + If you have the `ext-mbstring` error do `sudo apt-get install php7.0-mbstring` with your php version
 
 
-## MAMP (MacOS)
+## 1.2 MAMP (MacOS)
 
 1. Install MAMP : [www.mamp.info](https://www.mamp.info/en/)
 2. Clone the repository in ```/Application/MAMP/htdocs``` folder
