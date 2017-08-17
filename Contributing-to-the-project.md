@@ -25,7 +25,10 @@ php vendor/bin/homestead make
 vendor\\bin\\homestead make
 
 # Start Vagrant
-vagrant up
+vagrant up && vagrant ssh
+
+# Move to the directory of the project
+cd talent-linker
 
 # Seed database
 composer seed
