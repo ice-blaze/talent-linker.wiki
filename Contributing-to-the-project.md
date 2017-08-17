@@ -29,6 +29,11 @@ vagrant up
 
 # Seed database
 composer seed
+
+# Add the application key
+php artisan key:generate
+
+# Now you can go on localhost:8000
 ```
 
  + If you have the `ext-curl` error do `sudo apt-get install php7.0-curl` with your php version
