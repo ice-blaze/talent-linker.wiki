@@ -1,19 +1,39 @@
 # 1. Set up talent-linker locally
 
-## 1.1 Vagrant (MacOS, Linux, Windows)
+## 1.1 Vagrant (MacOS, Linux and Windows)
 You need to have composer and vagrant installed. ([More details](https://laravel.com/docs/5.3/homestead#per-project-installation))
 
+### 1.1.1 Installation
 ```bash
+# Install homestead
 composer require laravel/homestead --dev
+
+# Clone Talent-Linker repository
 git clone https://github.com/ice-blaze/talent-linker.git
 cd ./talent-linker
+
+# copy .env.example to .env and edit configure it as you want
+cp .env.example .env
+
+# Install composer requirements
 composer install
+
+# Linux / MacOS
+php vendor/bin/homestead make
+
+# Windows
+vendor\\bin\\homestead make
+
+# Start Vagrant
+vagrant up
+
+# Seed database
+composer seed
 ```
 
  + If you have the `ext-curl` error do `sudo apt-get install php7.0-curl` with your php version
  + If you have the `ext-dom` error do `sudo apt-get install php7.0-dom` with your php version
  + If you have the `ext-mbstring` error do `sudo apt-get install php7.0-mbstring` with your php version
-
 
 ## 1.2 MAMP (MacOS)
 
