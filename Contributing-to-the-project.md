@@ -24,7 +24,8 @@ php vendor/bin/homestead make
 # Windows
 vendor\\bin\\homestead make
 
-# add testing database (if you add another database in the Homestead.yaml, `vagrant reload --provision`
+# add testing database (if you add another 
+# database in the Homestead.yaml, `vagrant reload --provision`)
 composer create-testing-database
 
 # Start Vagrant
