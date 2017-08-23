@@ -1,5 +1,5 @@
 # Set up talent-linker with Laradock (docker) /!\ IN DEVELLOPMENT /!\
-You need to install git and docker
+Requirement: you need to install git and docker before the next commands.
 
 ```
 git clone --recursive https://github.com/ice-blaze/talent-linker.git
