@@ -1,4 +1,19 @@
-# 1. Set up talent-linker locally
+# Set up talent-linker with Laradock (docker) /!\ IN DEVELLOPMENT /!\
+You need to install git and docker
+
+```
+git clone --recursive https://github.com/ice-blaze/talent-linker.git
+git submodule update --init --recursive # only after a checkout
+cp .env.example.laradock .env
+cd laradock-talent-linker
+cp env-example .env
+sudo docker-compose up -d nginx mysql redis
+sudo docker-compose exec workspace bash
+composer install
+php artisan migrate:refresh --seed
+```
+
+# 1. Set up talent-linker Homestead (vagrant)
 
 ## 1.1 Vagrant (MacOS, Linux and Windows)
 You need to have composer and vagrant installed. ([More details](https://laravel.com/docs/5.3/homestead#per-project-installation))
