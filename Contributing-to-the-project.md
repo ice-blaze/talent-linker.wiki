@@ -7,7 +7,7 @@ git submodule update --init --recursive # only after a checkout
 cp .env.example.laradock .env
 cd laradock-talent-linker
 cp env-example .env
-sudo docker-compose up -d nginx mysql redis
+sudo docker-compose up -d nginx postgres
 sudo docker-compose exec workspace bash
 composer install
 php artisan migrate:refresh --seed
