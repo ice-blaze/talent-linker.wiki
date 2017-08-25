@@ -1,5 +1,5 @@
-# Set up talent-linker with Laradock (docker) /!\ IN DEVELLOPMENT /!\
-Requirement: you need to install git and docker before the next commands.
+# Set up talent-linker with Laradock (**Docker**)
+Requirement: you need to install [Git](https://git-scm.com/downloads) and [Docker](https://www.docker.com/community-edition#/download) before the next commands.
 
 ```
 git clone --recursive https://github.com/ice-blaze/talent-linker.git
@@ -17,12 +17,12 @@ php artisan serve
 ```
 go on [localhost](http://localhost)
 
-# 1. Set up talent-linker Homestead (vagrant)
+# Set up talent-linker Homestead (**Vagrant**)
 
-## 1.1 Vagrant (MacOS, Linux and Windows)
+## Vagrant (MacOS, Linux and Windows)
 You need to have composer and vagrant installed. ([More details](https://laravel.com/docs/5.3/homestead#per-project-installation))
 
-### 1.1.1 Installation
+### Installation
 ```bash
 # Install homestead
 composer require laravel/homestead --dev
@@ -65,7 +65,7 @@ Now you are good to go on <http://localhost:8000/>
  + If you have the `ext-dom` error do `sudo apt-get install php7.0-dom` with your php version
  + If you have the `ext-mbstring` error do `sudo apt-get install php7.0-mbstring` with your php version
 
-## 1.2 MAMP (MacOS)
+## MAMP (MacOS)
 
 1. Install MAMP : [www.mamp.info](https://www.mamp.info/en/)
 2. Clone the repository in ```/Application/MAMP/htdocs``` folder
@@ -88,9 +88,9 @@ mv composer.phar /usr/local/bin/composer
 5. Create with PhpMyAdmin a new database called "linker". You can access to PhpMyAdmin via MAMP default page.
 6. ```composer install```
 
-## 2. Check code style before commits
+# Check code style before commits
 There is an `pre-commit.sample` file. If you copy it in `cp pre-commit.sample ./.git/hooks/pre-commit` (Don't forget to make it executable: `chmod +x ./.git/hooks/pre-commit`) before each commit, PHP-CS-Fixer will be run and check for your code style. By default it only display you the change you have to do. But if you want it to make the changes directly, you have to change your `pre-commit` file at line 4 `DRY_RUN=false`
 
 
-## 3. Pull Requests
+# Pull Requests
 To enable us to quickly review and accept your pull requests, always create one pull request per issue and link the issue in the pull request. Never merge multiple requests in one unless they have the same root cause. Keep code changes as small as possible. Avoid pure formatting changes to code that has not been modified otherwise. Pull requests should contain tests whenever possible.
