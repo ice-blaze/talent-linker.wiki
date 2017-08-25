@@ -3,6 +3,7 @@ Requirement: you need to install git and docker before the next commands.
 
 ```
 git clone --recursive https://github.com/ice-blaze/talent-linker.git
+cd talent-linker
 git submodule update --init --recursive # only after a checkout
 cp .env.example.laradock .env
 cd laradock-talent-linker
@@ -10,8 +11,11 @@ cp env-example .env
 sudo docker-compose up -d nginx postgres
 sudo docker-compose exec workspace bash
 composer install
+php artisan key:generate
 php artisan migrate:refresh --seed
+php artisan serve
 ```
+go on [localhost](http://localhost)
 
 # 1. Set up talent-linker Homestead (vagrant)
 
