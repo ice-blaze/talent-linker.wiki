@@ -48,10 +48,7 @@ vendor\\bin\\homestead make
 composer create-testing-database
 
 # Start Vagrant
-vagrant up && vagrant ssh
-
-# Move to the directory of the project
-cd talent-linker
+vagrant up
 
 # Seed database
 composer seed
